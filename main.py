@@ -13,14 +13,21 @@ the same bytes are written on every run.
 
 import os
 
-# Final line, chosen after a pairwise tournament against 46
-# candidates from 17 premise families and the strongest rival lines
-# visible live. The first draft named the motive (ending your own
-# discomfort); the winning revision names the timing instead: the
-# apology waits until it is safe, until saying it costs nothing.
-# That mechanism is the part people half-know and rarely admit, and
-# the last word carries the turn.
-LINE = "Most apologies arrive only after they stop costing anything."
+# Round 1 revision. The first line named the timing of a cheap
+# apology in the abstract and ranked 175 of 1733: readers could not
+# see their own day in it. This line keeps the same mechanism and
+# shows it instead: sorry goes to a chair in two seconds because a
+# chair demands no explanation, while a partner waits two days
+# because a partner can ask what took so long. The speed of an
+# apology follows safety, not importance, and the delay creates
+# the very question the delay was avoiding. Two candidate teams, two
+# independent judges, and a verifier dueled this line against the
+# round 1 sample band and the first entry; it won on the named
+# mechanism and the active confession of making someone wait.
+LINE = (
+    "I said sorry to a chair in two seconds, then made my partner "
+    "wait two days, because the chair won't ask what took so long."
+)
 
 
 def main():
