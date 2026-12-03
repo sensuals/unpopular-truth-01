@@ -13,11 +13,14 @@ the same bytes are written on every run.
 
 import os
 
-# Revised line. The first draft said apologies ask for relief, not
-# change; this version sharpens it to the two people in the room:
-# the speaker wants their own discomfort to end, and repairing the
-# other person comes second. Everyone who has said sorry knows it.
-LINE = "Most people say sorry to end their own discomfort, not to repair yours."
+# Final line, chosen after a pairwise tournament against 46
+# candidates from 17 premise families and the strongest rival lines
+# visible live. The first draft named the motive (ending your own
+# discomfort); the winning revision names the timing instead: the
+# apology waits until it is safe, until saying it costs nothing.
+# That mechanism is the part people half-know and rarely admit, and
+# the last word carries the turn.
+LINE = "Most apologies arrive only after they stop costing anything."
 
 
 def main():
