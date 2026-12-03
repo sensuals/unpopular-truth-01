@@ -13,20 +13,26 @@ the same bytes are written on every run.
 
 import os
 
-# Round 1 revision. The first line named the timing of a cheap
-# apology in the abstract and ranked 175 of 1733: readers could not
-# see their own day in it. This line keeps the same mechanism and
-# shows it instead: sorry goes to a chair in two seconds because a
-# chair demands no explanation, while a partner waits two days
-# because a partner can ask what took so long. The speed of an
-# apology follows safety, not importance, and the delay creates
-# the very question the delay was avoiding. Two candidate teams, two
-# independent judges, and a verifier dueled this line against the
-# round 1 sample band and the first entry; it won on the named
-# mechanism and the active confession of making someone wait.
+# Round 2 revision. The chair line ranked 421 of 2094 in round 2,
+# below the abstract first line: a solo anecdote about apologising
+# to furniture, with a partner in it and a because-clause explaining
+# the motive, was less repeatable than the verdict-shaped lines in
+# the 51-100 sample band. That band is built on reply timing: nobody
+# is too busy, they ranked you below scrolling; nobody replies late
+# because they forgot, answering would make it their problem. This
+# line moves the cost mechanism of the first entry into that daily
+# territory and names what the fast reply buys: the feeling of
+# helping, without the help. Two candidate teams, two independent
+# judges, and a verifier dueled candidate lines against the round 2
+# sample band, the neighbours at rank 421, and both earlier entries.
+# The verifier's revision cuts the winning draft from 104 to 84
+# characters: replying in two seconds to feel helpful is an active
+# chase after the feeling, while the two-day delay lands exactly
+# when real help is owed. The fast side is chosen; the slow side
+# is forced. That asymmetry is the sting.
 LINE = (
-    "I said sorry to a chair in two seconds, then made my partner "
-    "wait two days, because the chair won't ask what took so long."
+    "We reply in two seconds to feel helpful, and in two days when "
+    "we must actually help."
 )
 
 
